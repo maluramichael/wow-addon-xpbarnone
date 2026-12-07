@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=wow-addon-xpbarnone)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=wow-addon-xpbarnone)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=wow-addon-xpbarnone)
 [![CurseForge](https://malura.de/badge/curseforge/xpbarnone-tbc.svg)](https://www.curseforge.com/wow/addons/xpbarnone-tbc)
 <!-- links:end -->
 
@@ -79,3 +80,5 @@ Token      | Description
 <!-- Document links -->
 [Heart of Azeroth]: https://www.wowhead.com/item=158075/heart-of-azeroth
 [World of Warcraft]: https://worldofwarcraft.com/
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=wow-addon-xpbarnone).
